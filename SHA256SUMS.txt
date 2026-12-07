@@ -1,2 +1,2 @@
-e6683b1b8c9a2f893acc0c34d3bd1f07e7b2f00878d0f046269ecbeae9e5dd7b  IndieBattle-Installer-x64.exe
-45033b4063c8495fd76dd6edcfcb23e075e50f2a112839c3bea75dfa88a5c901  IndieBattle-Portable-x64.exe
+62928b2887e12831e6be5c77ac49e09e99701c096a2358a769310dcc4df395a9  IndieBattleOnline-Setup-1.1.0-beta.1-x64.exe
+0942b21aa37eaf431713bab091f73cf72e3749c56aacbcbdebf8bb412b4df17d  IndieBattleOnline-1.1.0-beta.1-portable-x64.exe
